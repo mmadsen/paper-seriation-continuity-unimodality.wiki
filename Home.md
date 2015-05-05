@@ -3,7 +3,7 @@
 
 ## Concepts and Definitions ##
 
-[Cultural Relatedness](relatedness.md)
-[Unimodality](unimodality.md)
+* [Cultural Relatedness](relatedness.md)
+* [Unimodality](unimodality.md)
 
 
