@@ -1,1 +1,9 @@
-Welcome to the paper-seriation-continuity-unimodality wiki!
+# Wiki for paper-seriation-continuity-unimodality # 
+
+
+## Concepts and Definitions ##
+
+[Cultural Relatedness](relatedness.md)
+
+
+
