@@ -19,10 +19,15 @@ This is a lot of territory.  My guess is that we will probably end up breaking o
 ## Concepts and Definitions 
 
 * [[Unimodality]]
-* [[Cultural Relatedness|Cultural_Relatedness]]
+* [[Continuity]]
+
+## Measurement Issues
+
+* [[Distance Measures|Distance_Measures]]
+
 
 ## Theoretical Discussions
 
 * [[Relation To Cladistics|Relation_Cladistics]]
-
+* [[Cultural Relatedness|Cultural_Relatedness]]
 
