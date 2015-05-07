@@ -20,6 +20,7 @@ This is a lot of territory.  My guess is that we will probably end up breaking o
 
 * [[Unimodality]]
 * [[Continuity]]
+* [[Cultural Relatedness|Cultural_Relatedness]]
 
 ## Measurement Issues
 
@@ -28,6 +29,6 @@ This is a lot of territory.  My guess is that we will probably end up breaking o
 
 ## Theoretical Discussions
 
+* [[Unified Sketch of Relatedness|Unified_View_Relatedness]]
 * [[Relation To Cladistics|Relation_Cladistics]]
-* [[Cultural Relatedness|Cultural_Relatedness]]
 
