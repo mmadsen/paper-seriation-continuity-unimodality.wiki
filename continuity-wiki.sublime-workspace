@@ -55,7 +55,7 @@
 			"file": "Unified_View_Relatedness.md",
 			"settings":
 			{
-				"buffer_size": 32,
+				"buffer_size": 3826,
 				"line_ending": "Unix"
 			}
 		}
@@ -435,7 +435,7 @@
 						"translation.y": 0.0,
 						"zoom_level": 1.0
 					},
-					"stack_index": 2,
+					"stack_index": 1,
 					"type": "text"
 				},
 				{
@@ -463,24 +463,24 @@
 						"translation.y": 0.0,
 						"zoom_level": 1.0
 					},
-					"stack_index": 1,
+					"stack_index": 2,
 					"type": "text"
 				},
 				{
 					"buffer": 3,
 					"file": "Unified_View_Relatedness.md",
-					"semi_transient": true,
+					"semi_transient": false,
 					"settings":
 					{
-						"buffer_size": 32,
+						"buffer_size": 3826,
 						"regions":
 						{
 						},
 						"selection":
 						[
 							[
-								32,
-								32
+								3819,
+								3819
 							]
 						],
 						"settings":
@@ -564,7 +564,7 @@
 		[
 			[
 				"",
-				"~/Dropbox/Research/projects/coarsegraining/experiment-ctmixtures/ctmixtures.sublime-project"
+				"~/Dropbox/Research/websites/lnraw/lnraw.sublime-project"
 			]
 		],
 		"width": 902.0

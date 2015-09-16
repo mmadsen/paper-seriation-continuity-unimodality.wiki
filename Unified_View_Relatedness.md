@@ -33,6 +33,9 @@ The abstract view described above really forms a space of possible models, which
 
 What we're calling "continuity" seriation, for example, is basically the "minimum design distance graph" when the distance metric is the Chebshev distance on class frequency tuples, rather than Hamming distance on classes or attributes.  (NOTE:  Carl -- right?)
 
+## References Cited ##
+
+
 
 
 
