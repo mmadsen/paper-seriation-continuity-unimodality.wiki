@@ -31,7 +31,7 @@ While seriation has often been treated as a "dating" method, it is more generall
 
 The abstract view described above forms a design space of possible models, which vary in the "viewpoint" on cultural relatedness they give depending upon which distance metrics or edge connection rules one uses.  
 
-What we're calling "continuity" seriation, for example, is basically the "minimum design distance graph" when the distance metric is the Chebshev distance on class frequency tuples, rather than Hamming distance on classes or attributes. [[Chebshev distances|https://en.wikipedia.org/wiki/Chebyshev_distance]] are the greatest differences between two vectors along any coordinate dimension. In the case of frequency seriation, we calculate the Chebshev distance as the square root of the sum of the squared differences between class frequencies. 
+What we're calling "continuity" seriation, for example, is basically the "minimum design distance graph" when the distance metric is the Chebyshev distance on class frequency tuples, rather than Hamming distance on classes or attributes. [[Chebyshev distances|https://en.wikipedia.org/wiki/Chebyshev_distance]] are the greatest differences between two vectors along any coordinate dimension. In the case of frequency seriation, we calculate the Chebyshev distance as the square root of the sum of the squared differences between class frequencies. 
 
 ## References Cited ##
 
